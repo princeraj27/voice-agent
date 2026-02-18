@@ -1,0 +1,39 @@
+Conversation with Intercom
+Started on February 10, 2026 at 05:50 AM Pacific Time (US & Canada) time PST (GMT-0800)
+
+---
+
+05:50 AM | Jhon doe: tell me about testing
+
+05:50 AM | Fin: Testing in Intercom usually means trying things out before you roll them out to real customers. (https://www.intercom.com/help/en/articles/7321743-best-practices-for-testing-intercom-and-going-live) 
+ A common approach is to use a test workspace (a separate Intercom account) so you can safely test features and keep your main workspace data clean. (https://www.intercom.com/help/en/articles/188-create-a-test-workspace-in-intercom) 
+ Note: Fin’s AI Answers aren’t supported in test workspaces (only Custom Answers are). 
+ You can also test in production by showing the Messenger only to a test segment (for example, teammates with your company email, or visitors on a test page like #intercom-testing). 
+ If you tell me what you want to test (messages, Fin, workflows, or something else), I can suggest the best testing setup. 
+ [Image "Screenshot_2024-11-07_at_15_20_14.png?expires=1770732900&signature=e6edac3f862c2b0a13fd7c66aa00963cbe574182cf0d8c4fbd200ce0ecc95970&req=dSIjFcp%2FlYddXfMW1HO4zcICFkLaj%2BJzPVX5UxtMcPI1RZx2%2BhFuG%2Frd5d7f%0Av%2BJl%0A"] [Image "mPLnRF?expires=1770732900&signature=0d2b216dd3d146ff71a3623d674cf1225eaefd544a1cb02cab5c4796d27b84ae&req=cyEkHsp4n4BWFb4f3HP0gAeiDp0ZTDom43C%2F83S7P68fFslj%2BB5kdv%2F3IZAc%0AJ1I%3D%0A"] [Image "FaOsi5?expires=1770732900&signature=e8100d8483031c2a17f3f0172f3ea5cbf55f1872f1ead53139e7fc2be892259f&req=fCAvFc92nYdbFb4f3HP0gPxElOlJyVyLOtuD%2BTWzR59Nquv73wwLCCIEgXDS%0A47g%3D%0A"] 
+Sources:
+Create a test workspace in Intercom (https://www.intercom.com/help/en/articles/188-create-a-test-workspace-in-intercom)
+Best practices for testing Intercom and going live (https://www.intercom.com/help/en/articles/7321743-best-practices-for-testing-intercom-and-going-live)
+A/B test different message variations (https://www.intercom.com/help/en/articles/5296707-a-b-test-different-message-variations)
+Update your API version (https://developers.intercom.com/docs/build-an-integration/learn-more/rest-apis/update-your-api-version)
+
+05:50 AM | Fin: Is that what you were looking for?
+
+05:51 AM | Jhon doe: no my help aricle
+
+05:51 AM | Fin: Yep - you can preview a Help Center article before you make it public. (https://www.intercom.com/help/en/articles/9357931-create-and-manage-public-articles) 
+ Here’s how: 
+ - Publish the article 
+- Choose “As an unlisted public article” 
+ That creates a unique URL for the article, but it stays unlisted (so it won’t show up in your Help Center search or get indexed by search engines). 
+ One important note: publishing it (even as unlisted) makes it available to Fin and Copilot by default, but Fin/Copilot won’t include a link back to the source article in the answer. 
+ [Image "CleanShot+2025-01-15+at+17_24_58%402x.png?expires=1770732900&signature=02b92957bda594cdeb27bb73f9c99290a6f2b1909c07432011469f064101baaa&req=dSMkEM59mYhfWPMW1HO4zVxJqslANiliT6re1zfAANO9DGoif41KHQ6B%2Fbpb%0A%2Fol3%0A"] 
+Source:
+Create and manage public articles (https://www.intercom.com/help/en/articles/9357931-create-and-manage-public-articles)
+
+05:51 AM | Fin: Did that answer your question?
+
+05:55 AM | Fin: If you still need help with testing or publishing your Help Center article, I’m here to assist. Would you like to provide more details about what you’re trying to achieve or any specific issues you’re facing?
+
+---
+Exported from Intercom on February 10, 2026 at 05:56 AM Pacific Time (US & Canada) time PST (GMT-0800)
